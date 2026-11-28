@@ -18,7 +18,7 @@ fi
 # applications
 export EDITOR='nvim'
 export TERMINAL='alacritty'
-export BROWSER='qutebrowser'
+export BROWSER='brave'
 export BROWSERCLI='w3m'
 
 [ -z "$TMUX" ] && export TERM='xterm-256color'

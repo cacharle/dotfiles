@@ -27,7 +27,7 @@ set -gx PATH "$PATH:/opt/intelFPGA/25.1/quartus/bin/"
 set -gx EDITOR 'nvim'
 # set -gx TERMINAL 'alacritty'
 set -gx TERMINAL 'wezterm'
-set -gx BROWSER 'qutebrowser'
+set -gx BROWSER 'brave'
 set -gx BROWSERCLI 'w3m'
 
 # [ -z "$TMUX" ] && set -gx TERM 'xterm-256color'
